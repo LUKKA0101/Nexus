@@ -1,4 +1,4 @@
-package br.com.telainfinita.dadospessoais;
+package br.com.nexus.dadospessoais;
 
 public class Usuario {
     private String nome;

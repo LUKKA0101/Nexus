@@ -1,4 +1,4 @@
-package br.com.telainfinita.videos.avaliacoes;
+package br.com.nexus.videos.avaliacoes;
 
 public class Avaliacao {
     private int avaliacao;

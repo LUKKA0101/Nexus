@@ -1,6 +1,6 @@
-import br.com.telainfinita.dadospessoais.Usuario;
-import br.com.telainfinita.videos.Filme;
-import br.com.telainfinita.videos.Serie;
+import br.com.nexus.dadospessoais.Usuario;
+import br.com.nexus.videos.Filme;
+import br.com.nexus.videos.Serie;
 
 import java.util.ArrayList;
 

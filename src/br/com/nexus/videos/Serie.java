@@ -1,4 +1,4 @@
-package br.com.telainfinita.videos;
+package br.com.nexus.videos;
 
 public class Serie extends Base {
     private int episodioPortemporarada;
